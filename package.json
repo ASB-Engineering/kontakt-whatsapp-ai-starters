@@ -1,0 +1,24 @@
+{
+  "name": "kontakt-whatsapp-ai-starters",
+  "version": "0.1.0",
+  "description": "Runnable Node.js/TypeScript starters for Kontakt: WhatsApp Authentication OTP, Braze/MoEngage/Customer.io two-way WhatsApp AI bridges, Africa SMS Sender IDs, and custom HTTP AI tools.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ASB-Engineering/kontakt-whatsapp-ai-starters.git"
+  },
+  "homepage": "https://usekontakt.com",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.0"
+  }
+}
